@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:28:42.854Z",
+  "generated_at": "2026-12-14T16:33:49.577Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -281,6 +281,19 @@
       "path": "math/0038-log-likelihood-gradients",
       "first_solved_at": "2026-12-14T16:26:31.832Z",
       "last_pushed_at": "2026-12-14T16:26:31.832Z"
+    },
+    "problem:23": {
+      "kind": "problem",
+      "id": "23",
+      "title": "Softmax Activation Function Implementation ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/23",
+      "path": "problems/0023-softmax-activation-function-implementation",
+      "first_solved_at": "2026-12-14T16:31:40.035Z",
+      "last_pushed_at": "2026-12-14T16:31:40.035Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
