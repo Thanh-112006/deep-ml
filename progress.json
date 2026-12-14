@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:02:57.995Z",
+  "generated_at": "2026-12-14T16:28:42.854Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -270,6 +270,17 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-12-14T15:00:47.671Z",
       "last_pushed_at": "2026-12-14T15:00:47.671Z"
+    },
+    "math:38": {
+      "kind": "math",
+      "id": "38",
+      "title": "Log-Likelihood Gradients",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/38",
+      "path": "math/0038-log-likelihood-gradients",
+      "first_solved_at": "2026-12-14T16:26:31.832Z",
+      "last_pushed_at": "2026-12-14T16:26:31.832Z"
     }
   }
 }
