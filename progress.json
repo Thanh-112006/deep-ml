@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:32:32.395Z",
+  "generated_at": "2026-12-15T02:53:39.195Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -305,6 +305,19 @@
       "path": "problems/0039-implementation-of-log-softmax-function",
       "first_solved_at": "2026-12-15T02:30:22.561Z",
       "last_pushed_at": "2026-12-15T02:30:22.561Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:134": {
+      "kind": "problem",
+      "id": "134",
+      "title": "Compute Multi-class Cross-Entropy Loss",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/134",
+      "path": "problems/0134-compute-multi-class-cross-entropy-loss",
+      "first_solved_at": "2026-12-15T02:51:29.185Z",
+      "last_pushed_at": "2026-12-15T02:51:29.185Z",
       "language": "python",
       "lines": 8
     }
