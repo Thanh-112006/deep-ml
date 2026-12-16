@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 16 problems · 0 labs · 9 math · 4 intuition
+**30** solved · 17 problems · 0 labs · 9 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Build Vocabulary from Token List](https://www.deep-ml.com/problems/941) | easy | 2026-12-16 | [solution](problems/0941-build-vocabulary-from-token-list) |
 | [Calculate Cosine Similarity Between Vectors](https://www.deep-ml.com/problems/76) | easy | 2026-12-14 | [solution](problems/0076-calculate-cosine-similarity-between-vectors) |
 | [Calculate Perplexity for Language Models](https://www.deep-ml.com/problems/320) | easy | 2026-12-15 | [solution](problems/0320-calculate-perplexity-for-language-models) |
 | [Compute Multi-class Cross-Entropy Loss](https://www.deep-ml.com/problems/134) | easy | 2026-12-15 | [solution](problems/0134-compute-multi-class-cross-entropy-loss) |
