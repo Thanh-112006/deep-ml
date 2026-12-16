@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:40:04.081Z",
+  "generated_at": "2026-12-16T08:59:14.578Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -372,6 +372,19 @@
       "last_pushed_at": "2026-12-16T08:37:53.173Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:942": {
+      "kind": "problem",
+      "id": "942",
+      "title": "Simple Word Tokenizer Encode and Decode",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/942",
+      "path": "problems/0942-simple-word-tokenizer-encode-and-decode",
+      "first_solved_at": "2026-12-16T08:57:03.601Z",
+      "last_pushed_at": "2026-12-16T08:57:03.601Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
