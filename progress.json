@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:49:20.963Z",
+  "generated_at": "2026-12-16T08:22:27.833Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -356,9 +356,9 @@
       "url": "https://www.deep-ml.com/problems/940",
       "path": "problems/0940-regex-based-text-tokenizer",
       "first_solved_at": "2026-12-15T17:47:10.513Z",
-      "last_pushed_at": "2026-12-15T17:47:10.513Z",
+      "last_pushed_at": "2026-12-16T08:20:17.132Z",
       "language": "python",
-      "lines": 11
+      "lines": 13
     }
   }
 }
